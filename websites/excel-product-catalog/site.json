@@ -1,0 +1,13 @@
+{
+  "name": "excel-product-catalog",
+  "title": "Excel Product Catalog",
+  "description": "Product catalog generated from Excel data (4 products)",
+  "template": "catalog",
+  "created": "2025-11-30T06:20:44.680Z",
+  "pages": [
+    "index"
+  ],
+  "dataSource": "excel",
+  "recordCount": 4,
+  "sourceFile": "./examples/sample-products.xlsx"
+}

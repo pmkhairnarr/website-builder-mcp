@@ -1,0 +1,11 @@
+{
+  "name": "ai-portfolio",
+  "title": "AI Developer Portfolio",
+  "description": "Showcasing AI development and MCP server expertise",
+  "template": "portfolio",
+  "created": "2025-11-30T03:08:24.151Z",
+  "pages": [
+    "index",
+    "about"
+  ]
+}
